@@ -1,0 +1,23 @@
+* {
+  margin: 0;
+  padding: 0;
+  -webkit-box-sizing: border-box;
+          box-sizing: border-box;
+}
+
+.container {
+  width: 800px;
+  height: 200px;
+  margin: 0 auto;
+  background-color: #80c1ef;
+}
+
+.container p {
+color: red;
+}
+
+.container p span {
+  color: green;
+  }
+  
+/*# sourceMappingURL=main.css.map */
